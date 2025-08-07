@@ -1,0 +1,9 @@
+server-vfs/fpgafs.ko  
+server-vfs/fpgafs.mod  
+server-vfs/fpgafs.mod.c  
+server-vfs/fpgafs.mod.o  
+server-vfs/fpgafs.o    
+server-vfs/modules.order  
+server-vfs/Module.symvers
+server-vfs/.*
+server-listener/fpgafs-listener
